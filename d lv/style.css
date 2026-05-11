@@ -1,0 +1,163 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#05010a;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* FUNDO */
+canvas{
+  position:fixed;
+  top:0;
+  left:0;
+  z-index:-2;
+}
+
+.scanlines{
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:repeating-linear-gradient(
+    to bottom,
+    rgba(255,255,255,0.03),
+    rgba(255,255,255,0.03) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  z-index:-1;
+  pointer-events:none;
+}
+
+/* INTRO */
+#intro{
+  position:fixed;
+  width:100%;
+  height:100vh;
+  background:black;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  z-index:999;
+}
+
+.glitch{
+  font-size:42px;
+  color:#b300ff;
+  animation:glitch 1s infinite;
+  font-style:unset;
+}
+
+@keyframes glitch{
+  0%{text-shadow:2px 2px #b300ff;}
+  50%{text-shadow:-2px -2px #6a00ff;}
+  100%{text-shadow:2px 2px #b300ff;}
+}
+
+/* NAV */
+nav{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:15px;
+  background:rgba(20,0,35,0.8);
+  position:sticky;
+  top:0;
+}
+
+nav button{
+  background:transparent;
+  border:1px solid #b300ff;
+  color:white;
+  padding:8px 14px;
+  cursor:pointer;
+}
+
+/* SEÇÕES */
+section{
+  display:none;
+  padding:60px 20px;
+  min-height:100vh;
+}
+
+section.active{
+  display:block;
+}
+
+/* CARTA */
+.letter{
+  background:rgba(20,0,40,0.8);
+  padding:20px;
+  border-radius:10px;
+}
+
+/* CONQUISTAS */
+.achievement{
+  position:fixed;
+  top:20px;
+  right:20px;
+  background:#1a002b;
+  padding:10px;
+  border:1px solid #b300ff;
+  font-size:12px;
+}
+
+/* BOTÃO SECRETO */
+#secretBtn{
+  display:none;
+  position:fixed;
+  bottom:80px;
+  right:20px;
+  background:#b300ff;
+  border:none;
+  padding:10px;
+  color:white;
+  cursor:pointer;
+}
+
+/* FIXOS */
+.music{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+}
+
+.gif{
+  width:70px;
+  position:fixed;
+  bottom:10px;
+  left:10px;
+}
+.sprite {
+  width: 120px;   /* tamanho de 1 frame */
+  height: 120px;
+
+  background-image: url("assets/sprite\ sheet.jpg");
+  background-repeat: no-repeat;
+
+  animation: run 0.8s steps(8) infinite;
+}
+.sprite-boy {
+  background-position-y: 0px;
+  animation: run-boy 0.8s steps(8) infinite;
+}
+
+@keyframes run-boy {
+  from { background-position: 0px 0px; }
+  to   { background-position: -960px 0px; } /* 8 frames */
+}
+.sprite-girl {
+  background-position-y: -120px; /* desce 1 linha */
+  animation: run-girl 0.8s steps(8) infinite;
+}
+
+@keyframes run-girl {
+  from { background-position: 0px -120px; }
+  to   { background-position: -960px -120px; }
+}

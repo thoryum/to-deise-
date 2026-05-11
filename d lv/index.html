@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Purple Memory System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="scanlines"></div>
+<canvas id="bg"></canvas>
+
+<!-- INTRO -->
+<div id="intro">
+  <div class="glitch">GANGSTA FOFINHA </div>
+  <button onclick="enterSite()">ACCESS</button>
+</div>
+
+<!-- NAV -->
+<nav>
+  <button onclick="tab('home')">Home</button>
+  <button onclick="unlock('photos'); tab('photos')">Fotos</button>
+  <button onclick="unlock('letter'); tab('letter')">Carta</button>
+  <button onclick="unlock('memories'); tab('memories')">Memórias</button>
+</nav>
+
+<!-- CONQUISTAS -->
+<div class="achievement">
+  Conquistas:
+  <div id="achList">Nada ainda :c</div>
+</div>
+
+<!-- SEÇÕES -->
+<section id="home" class="active">
+  <h1 id="type"></h1>
+</section>
+
+<section id="photos">
+  <h2>Galeria</h2>
+</section>
+
+<section id="letter">
+  <div class="letter">
+    <h2>Carta</h2>
+    <p>memória viva em código.</p>
+  </div>
+</section>
+
+<section id="memories">
+  <h2>Memórias</h2>
+</section>
+
+<section id="secret">
+  <h1>🔓 SISTEMA SECRETO DESBLOQUEADO</h1>
+</section>
+
+<button id="secretBtn" onclick="tab('secret')">Acesso Especial</button>
+
+<!-- UI FIXA -->
+<div class="music">🎵</div>
+<div class="sprite sprite-boy"></div>
+<div class="sprite sprite-girl"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
